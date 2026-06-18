@@ -1,3 +1,0 @@
-uiautomator2>=2.16.22
-requests>=2.31.0
-pytest>=8.1.0
